@@ -8,4 +8,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/StationPrototype.unity
     guid: a1d43c6eacac423f98c7e072a9e2015f
-  m_configObjects: {}
+  m_configObjects:
+    ByteDance.PICO.XR.Settings: {fileID: 11400000, guid: c42b7c93a2ba4c968764827097ca3e49, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d4a4f7b02c5b48bc8ca1eae6f09e0dc7, type: 2}
